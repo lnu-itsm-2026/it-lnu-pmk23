@@ -18,7 +18,7 @@
 | 3 |Ol3g4s | Ol3g4s | sihebs| xxhe3ripped | xxhe3ripped |
 | 4 | xxhe3ripped | Ol3g4s | xxhe3ripped | Ol3g4s | sihebs |
 | 5 | xxhe3ripped | Ol3g4s | sihebs | xxhe3ripped | sihebs |
-| 6 | | | | | |
+| 6 | Ol3g4s | sihebs | xxhe3ripped | Ol3g4s | xxhe3ripped |
 | 7 | | | | | |
 | 8 | | | | | |
 
@@ -29,5 +29,5 @@
 | GitHub-нік | Ім'я | Роль зараз |
 |---|---|---|
 | @xxhe3ripped | Блищик Катерина | Change Manager+Communications |
-|ol3g4s| Пилипчак олег | Incident Manager |
+|ol3g4s| Пилипчак олег | Service Owner+Risk & Knowledge |
 | sihebs | Кулик Софія | Service Owner+Risk & Knowledge |
