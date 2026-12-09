@@ -30,4 +30,4 @@
 |---|---|---|
 | @xxhe3ripped | Блищик Катерина | Change Manager+Communications |
 |ol3g4s| Пилипчак олег | Risk & Knowledge+Communications |
-| sihebs | Кулик Софія | Service Owner+Risk & Knowledge |
+| sihebs | Кулик Софія | Incident Manager |
