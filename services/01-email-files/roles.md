@@ -12,7 +12,7 @@
 | 3 | immortalityss | immortalityss | Markisha1337 | 15FoxyPirate15 | — |
 | 4 | 15FoxyPirate15 | Markisha1337 | 15FoxyPirate15 | immortalityss | Markisha1337 |
 | 5 | Markisha1337 | 15FoxyPirate15 | immortalityss | Markisha1337 | immortalityss |
-| 6 | | | | | |
+| 6 | immortalityss | immortalityss | Markisha1337 | 15FoxyPirate15 | 15FoxyPirate15 |
 | 7 | | | | | |
 | 8 | | | | | |
 
