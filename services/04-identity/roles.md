@@ -13,8 +13,8 @@
 | 4 |minagrm|rspdr66|Nazark1|orest3642|Nazark1|
 | 5 |Nazark1|orest3642|rspdr66|minagrm|rspdr66|
 | 6 |Nazark1|orest3642|rspdr66|minagrm|rspdr66|
-| 7 | | | | |
-| 8 | | | | |
+| 7 |rspdr66|minagrm|orest3642|Nazark1|minagrm|
+| 8 |rspdr66|minagrm|orest3642|Nazark1|minagrm|
 
 ## Склад команди
 
