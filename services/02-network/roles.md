@@ -13,7 +13,7 @@
 | 4 | Maksym-coder | MaksymGD | yanderkachan9-bot | andriiko111 | andr1qn |
 | 5 | Maksym-coder | andriiko111 | andr1qn | MaksymGD | yanderkachan9-bot |
 | 6 | andr1qn | MaksymGD | andriiko111 | Maksym-coder | yanderkachan9-bot |
-| 7 | | | | | |
+| 7 | | | |  yanderkachan9-bot | |
 | 8 | | | | | |
 
 ## Склад команди
